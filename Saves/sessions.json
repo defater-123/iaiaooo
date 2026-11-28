@@ -7,6 +7,14 @@
       "created": "2026-11-28T14:35:34.340539",
       "expires": "2026-11-28T20:25:34.340563",
       "activated_at": ""
+    },
+    "FC60CB78": {
+      "ip": "68.220.59.114",
+      "password": "7x1ejWR2cQGGprChalB",
+      "token": "",
+      "created": "2026-11-28T22:15:42.999671",
+      "expires": "2026-11-29T04:05:42.999689",
+      "activated_at": ""
     }
   }
 }
